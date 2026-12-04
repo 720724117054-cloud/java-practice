@@ -1,0 +1,47 @@
+
+import java.util.Scanner;
+
+class BinaryOctal {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first binary number: ");
+        int a = sc.nextInt();
+
+        System.out.print("Enter second binary number: ");
+        int b = sc.nextInt();
+
+        int decimal1 = 0, decimal2 = 0;
+        int power = 1;
+
+        while (a > 0) {
+            int digit = a % 10;
+            decimal1 = decimal1 + digit * power;
+            power = power * 2;
+            a = a / 10;
+        }
+
+        power = 1;
+
+        while (b > 0) {
+            int digit = b % 10;
+            decimal2 = decimal2 + digit * power;
+            power = power * 2;
+            b = b / 10;
+        }
+
+        int sum = decimal1 + decimal2;
+
+        int octal = 0;
+        power = 1;
+
+        while (sum > 0) {
+            int remainder = sum % 8;
+            octal = octal + remainder * power;
+            power = power * 10;
+            sum = sum / 8;
+        }
+
+        System.out.println("Addition in octal = " + octal);
+    }
+}
