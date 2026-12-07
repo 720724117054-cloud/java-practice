@@ -28,5 +28,5 @@ class CountingValleys {
         }
 
         System.out.println("Number of valleys: " + valleys);
-    }
+    }       
 }
