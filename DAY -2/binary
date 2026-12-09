@@ -1,3 +1,4 @@
+//Get 2 binary inputs from user ,perform addition and print it as octal number (no o predefined functions)
 
 import java.util.Scanner;
 

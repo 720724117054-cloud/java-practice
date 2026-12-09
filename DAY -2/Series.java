@@ -1,3 +1,4 @@
+// Write a java program to print 1 + 1/x + 1/x^2 + 1/x^3 + 1/x^4 + ... + 1/x^n using parameterized constructors
 import java.util.Scanner;
 class Series {
     int x, n;

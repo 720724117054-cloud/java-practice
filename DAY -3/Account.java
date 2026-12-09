@@ -1,3 +1,4 @@
+//
 class Account {
     String name;
     double balance;

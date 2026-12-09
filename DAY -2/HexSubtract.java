@@ -1,4 +1,4 @@
-
+// Get 2 hexadecimal values,subtract them and print it as decimal
 import java.util.Scanner;
 
 class HexSubtract {
