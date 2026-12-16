@@ -62,7 +62,7 @@ class Department extends College {
     void display() {
         System.out.println("Institution: " + name);
         System.out.println("Location: " + location);
-        System.out.println("University: " + university);
+                System.out.println("University: " + university);
         System.out.println("Departments: " + departments);
         System.out.println("Department: " + deptName);
         System.out.println("HOD: " + hod);
