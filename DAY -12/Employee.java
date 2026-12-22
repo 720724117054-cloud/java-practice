@@ -66,4 +66,4 @@ class Main {
         e = new Intern(103, "Kavi");
         System.out.println("Intern Salary: " + e.calculateSalary());
     }
-}
+}Y Y
